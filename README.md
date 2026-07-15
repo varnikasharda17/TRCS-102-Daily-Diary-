@@ -51,9 +51,9 @@ Each week's diary (7 days per week, 28 days across the 4-week Foundational Cours
  
 | Week | Focus Area | Diary Entry |
 |---|---|---|
-| Week 1 | Foundations of Data Exploration | [View](week1.md) |
-| Week 2 | Advanced Data Exploration | [View](week2.md) |
-| Week 3 | Machine Learning Essentials | [View](week3.md) |
-| Week 4 | Machine Learning and EDA Integration | [View](week4.md) |
+| Week 1 | Foundations of Data Exploration | [View](WEEK1.md) |
+| Week 2 | Advanced Data Exploration | [View](WEEK2.md) |
+| Week 3 | Machine Learning Essentials | [View](WEEK3.md) |
+| Week 4 | Machine Learning and EDA Integration | [View](WEEK4.md) |
  
 ---
