@@ -1,0 +1,42 @@
+# Local Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+# Credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.*
+credentials.*
+*.pem
+*.key
+*.p12
+*.pfx
+# Local inputs, downloaded reports and temporary output
+uploads/
+exports/
+reports/
+tmp/
+temp/
+*.log
+*.tmp
+*.bak
+*.zip
+# Editors and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+# Keep required fitted models, source assets and .streamlit/config.toml tracked.

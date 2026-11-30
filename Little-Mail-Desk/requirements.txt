@@ -1,0 +1,9 @@
+streamlit>=1.59.2,<2
+scikit-learn==1.6.1
+joblib
+nltk>=3.9
+Pillow
+pytesseract
+PyPDF2>=3,<4
+python-docx
+fpdf2

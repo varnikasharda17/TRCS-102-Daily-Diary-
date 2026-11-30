@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+<title id="title">Little Mail Desk envelope and shield</title>
+<rect width="64" height="64" rx="18" fill="#733951"/>
+<path d="M15 21h34a4 4 0 0 1 4 4v17a4 4 0 0 1-4 4H15a4 4 0 0 1-4-4V25a4 4 0 0 1 4-4Z" fill="none" stroke="#fff3ed" stroke-width="2.8"/>
+<path d="m13 24 19 13 19-13" fill="none" stroke="#fff3ed" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M46 31c3.2 2.3 7 3.1 10 3.5v7.8c0 6-4.4 10.1-10 12.2-5.6-2.1-10-6.2-10-12.2v-7.8c3-.4 6.8-1.2 10-3.5Z" fill="#e7a8bc" stroke="#733951" stroke-width="2"/>
+<path d="m42 42 3 3 5-6" fill="none" stroke="#44263a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
