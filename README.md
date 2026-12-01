@@ -10,7 +10,7 @@ This repository documents my **4-week learning journey** through daily concepts,
 
 Explore **Little Mail Desk**, an AI-assisted email threat detection application built with Streamlit and a fitted TF-IDF + Logistic Regression model.
 
-- **[Open Little Mail Desk — Live App](https://mpe83vretaptux3cqyyrxi.streamlit.app/)**
+- **[Open Little Mail Desk — Live App](https://little-mail-desk-3jkxed2bwdfwkb7btju2l9.streamlit.app/)**
 - [View the standalone project repository](https://github.com/varnikasharda17/Little-Mail-Desk)
 - [View the project files in this training diary](Little-Mail-Desk/)
 
