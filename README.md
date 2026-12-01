@@ -6,6 +6,16 @@ This repository documents my **4-week learning journey** through daily concepts,
 
 ---
 
+## Featured Project: Little Mail Desk
+
+Explore **Little Mail Desk**, an AI-assisted email threat detection application built with Streamlit and a fitted TF-IDF + Logistic Regression model.
+
+- **[Open Little Mail Desk — Live App](https://mpe83vretaptux3cqyyrxi.streamlit.app/)**
+- [View the standalone project repository](https://github.com/varnikasharda17/Little-Mail-Desk)
+- [View the project files in this training diary](Little-Mail-Desk/)
+
+---
+
 # Daily Training Diary
 
 ### Next-Gen Data Exploration with ML and Generative AI
